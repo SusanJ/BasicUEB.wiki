@@ -29,8 +29,8 @@ Translation to UEB can also be more difficult partly because its strategy to avo
 careful attention to
 an increased number of special
 cases including numeric and Grade 1 modes and the Standing Alone rule. 
-It adds a capitals passage indicator that applies passages including any sequences that don't
-contain small letters, not just sequences limited to capital letters as does its
+It adds a capitals passage indicator that applies to passages including any sequences that don't
+contain small letters, not just to sequences limited to capital letters as does its
 capitals word indicator.
 It provides not one but four built-in sets of typeform
 indicators plus three additional sets that transcribers can use for their choices of
