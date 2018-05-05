@@ -1,5 +1,5 @@
 **Parsing** is an essential technology in computer science.  Parsing is how
-computer programs  written by humans are automatically converted to the machine code that computers understand.  Providing a technical introduction to this huge
+computer programs  written by humans im programming languagesare automatically converted to the machine code that computers understand.  Providing a technical introduction to this huge
 and important subject is way beyond the scope of this wiki. However,
 by giving a few braille-based examples I hope to make it clear how
 I've been using parsing to aid in automating the accurate translation of print 
@@ -21,10 +21,10 @@ rather than needing to use parsing.
 Unfortunately, manual use of "find and replace" isn't adequate for translating
 print to contracted braille.]
 
-Before I get to the second and third steps , I want to first explain more
-about how to create a lexer app.  There are a number of software tools that
+Before I get to the second and third steps, I want to first explain 
+ how to create a lexer app.  There are a number of software tools that
 create lexers but the one I'm using is  [ANTLR 4](http://www.antlr.org) which has some nice
-advantages I'll describe later wiki pages.  In order to create the desired lexer
+advantages I'll describe in later wiki pages.  In order to create the desired lexer
 the 
 ANTLR 4 user writes a specification for the lexer known as a lexer grammar
 and the 
