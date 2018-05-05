@@ -8,7 +8,7 @@ utilized in  this project is not appropriate for real-time translation
 (of streaming input) such as that 
 provided by screenreaders and braille displays.
 
-A second goal is to learn  whether the apparently new approach of *parsing a print document* as the first step 
+A second goal is to learn  whether the apparently new approach of *parsing a print document* as the first steps 
 in its translation  to braille is useful.  So far I've found it very effective.  In the past 
 I'd previously developed translators from print to EBAE using a variant of the 
 well-known translation table (see [article](http://www.dotlessbraille.org/brlalgs.htm))
