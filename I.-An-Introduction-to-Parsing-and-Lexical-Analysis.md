@@ -36,8 +36,8 @@ a lexer to do is what I described earlier, the
 lexer grammar 
 would only need these two lines:
 
-`AND: 'and';`
- `LETTER: '[a-z]';`
+```AND: 'and';
+ LETTER: [a-z];```
 
 [At this point braille transcribers might be thinking  it's not always correct to use a contraction.  It  used to be frowned on to use the
 contraction for "and" in "Vandyke" although per Rulebook Sec. 10.3.1, it
