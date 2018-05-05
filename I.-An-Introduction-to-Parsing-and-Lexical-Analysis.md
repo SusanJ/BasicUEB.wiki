@@ -23,7 +23,7 @@ print to contracted braille.]
 
 Before I get to the second step, "grammatical analysis," I want to first explain more
 about how to create a lexer app.  There are a number of software tools that
-create lexers but the one I'm using is  [ANTLR 4](www.antlr.org) which has some nice
+create lexers but the one I'm using is  [ANTLR 4](http://www.antlr.org) which has some nice
 advantages I'll describe later.  In order to create the desired lexer
 the 
 ANTLR 4 user writes a specification for the lexer known as a lexer grammar
