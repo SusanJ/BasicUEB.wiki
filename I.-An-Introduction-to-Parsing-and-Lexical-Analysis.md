@@ -21,7 +21,7 @@ rather than needing to use parsing.
 Unfortunately, manual use of "find and replace" isn't adequate for translating
 print to contracted braille.]
 
-Before I get to the second step, "grammatical analysis," I want to first explain more
+Before I get to the second and third steps , I want to first explain more
 about how to create a lexer app.  There are a number of software tools that
 create lexers but the one I'm using is  [ANTLR 4](http://www.antlr.org) which has some nice
 advantages I'll describe later wiki pages.  In order to create the desired lexer
