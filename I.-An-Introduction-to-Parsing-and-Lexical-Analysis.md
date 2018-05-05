@@ -1,5 +1,6 @@
 **Parsing** is an essential technology in computer science.  Parsing is how
-computer programs  written by humans im programming languagesare automatically converted to the machine code that computers understand.  Providing a technical introduction to this huge
+computer programs  developed by humans using programming languages 
+are automatically converted to the machine code that computers understand.  Providing a technical introduction to this huge
 and important subject is way beyond the scope of this wiki. However,
 by giving a few braille-based examples I hope to make it clear how
 I've been using parsing to aid in automating the accurate translation of print 
