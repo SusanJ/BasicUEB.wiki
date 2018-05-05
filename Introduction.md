@@ -8,11 +8,12 @@ utilized in  this project is not appropriate for real-time translation
 (of streaming input) such as that 
 provided by screenreaders and braille displays.
 
-A second goal is to learn  whether the apparently new approach of *parsing a print document* as the first steps 
+A second goal is to learn  whether this apparently new approach of *parsing a print document* as the first steps 
 in its translation  to braille is useful.  So far I've found it very effective.  In the past 
-I'd previously developed translators from print to EBAE using a variant of the 
+I've  developed translators from print to EBAE using a variant of the 
 well-known translation table (see [article](http://www.dotlessbraille.org/brlalgs.htm))
-approach.  This experiment is thus to some extent an apples and oranges comparison in that 
+approach but I've not done that for UEB.  This will be to some extent and apples and oranges comparison 
+for that reason and also because 
 it is both easier and
 more difficult to translate print to UEB than to EBAE.
 
@@ -31,11 +32,11 @@ Translation to UEB can also be more difficult partly because its strategy to avo
 careful attention to
 an increased number of special
 cases including numeric and Grade 1 modes and the Standing Alone rule. 
-It adds a capitals passage indicator that applies to passages including any sequences that don't
-contain small letters, not just to sequences limited to capital letters as does its
-capitals word indicator.
-It provides not one but four built-in sets of typeform
+It adds a capitals passage indicator that applies to passages that don't
+contain small letters but can contain non-alphabetic characters in addition to capital lettres
+which is in contrast to its capitals word indicator that applies only to
+sequences consisting entirely of capital letters. It provides not one but four built-in sets of typeform
 indicators plus three additional sets that transcribers can use for their choices of
 of other typeforms. 
 
-Planned upcoming wiki pages will explain what parsing is and how I've been using it.
+Planned upcoming wiki pages will explain what parsing is and how I've been taking advantage of it.
