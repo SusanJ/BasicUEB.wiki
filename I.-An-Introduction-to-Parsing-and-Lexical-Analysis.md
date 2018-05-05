@@ -43,8 +43,9 @@ would only need these two lines:
 
 [At this point braille transcribers might be thinking  it's not always correct to use a contraction
 which is true.  It  used to be frowned on to use the
-contraction for "and" in "Vandyke" although per Rulebook Sec. 10.3.1, it
-is permitted in UEB. Later I'll explain how the use of ANTLR 4 aids in dealing
+contraction for "and" in "Vandyke" and "bandog" although per Rulebook Sec. 10.3.1, the former
+is permitted in UEB; I don't know about the latter. 
+Later I'll explain how the use of ANTLR 4 simplifies dealing
 with exceptions and other difficult issues.]
 
 The second step in parsing is carried out by a second app known
