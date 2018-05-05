@@ -23,15 +23,15 @@ certain words and thus doesn't use the
 join word contractions (to, by, into).  UEB explicitly specifies
 the (currently 529) words where the use of shortforms as partword contractions is
 correct. UEB's specifications for hesitations and 
-other special cases listed in the aove-referenced article are more detailled.  
+other special cases listed in the above-referenced article are more detailed.  
 
 Translation to UEB can also be more difficult partly because its strategy to avoid ambiguity requires
 careful attention to
 an increased number of special
 cases including numeric and Grade 1 modes and the Standing Alone rule. 
-It adds a capitals passage indicator that applies to any sequences that don't
-contain small letters, not just sequences with capital letters as does its
+It adds a capitals passage indicator that applies passages including any sequences that don't
+contain small letters, not just sequences limited to capital letters as does its
 capitals word indicator.
-It provides not one but four built-in typeform
-indicators plus three additional typeform indicators that transcribers can use for other
-typeforms. 
+It provides not one but four built-in sets of typeform
+indicators plus three additional sets that transcribers can use for their choices of
+of other typeforms. 
