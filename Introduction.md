@@ -1,30 +1,37 @@
 Welcome to the BasicUEB wiki! These posts are intended for persons with some
 familiarity with English contracted literary braille. 
 
-One goal of this project is to develop software for automatically translating entire 
+One goal of the BasicUEB project is to develop software for automatically translating entire 
 non-technical print documents to
 UEB contracted literary braille.  The project does not address real-time translation such as that 
-supported by screenreaders and braille display.
+supported by screenreaders and braille displays.
 
 A second goal is to learn  whether the approach of parsing a print document as the first step 
-in translation  to braille is useful.  So far I've found it very effective.  In the past 
-I'd previously written translators from print to EBAE using a variant of the 
+in its translation  to braille is useful.  So far I've found it very effective.  In the past 
+I'd previously developed translators from print to EBAE using a variant of the 
 well-known translation table (see [article](http://www.dotlessbraille.org/brlalgs.htm))
 approach.  This experiment is thus to some extent an apples and oranges comparison in that 
 it is both easier and
 more difficult to translate print to UEB than to EBAE.
 
-UEB is easier for several reasons.  One is that it does not use sequencing or lack of spacing between 
+Translation to UEB is easier to automate for several reasons.  In the first place, it was designed to
+for that purpose by taking into consideration issues that affect automatic translation to EBAE.  (This does not necessarily mean that UEB braille is easier for braille readers to
+interpret.  As one example EBAE uses only seven or eight indicators whereas UEB has over
+50!) 
+UEB  does not use sequencing or lack of spacing between 
 certain words and thus doesn't use the 
-join word contractions (to, by, into). Another is that UEB explicitly specifies
+join word contractions (to, by, into).  UEB explicitly specifies
 the (currently 529) words where the use of shortforms as partword contractions is
-correct. It also has a somewhat more standard treatment of hesitations and the
-other special cases listed in the aove-referenced article.  
+correct. UEB's specifications for hesitations and 
+other special cases listed in the aove-referenced article are more detailled.  
 
 Translation to UEB can also be more difficult partly because its strategy to avoid ambiguity requires
 careful attention to
 an increased number of special
-cases including numeric and Grade 1 modes and the Standing Alone rule.
-It provides four built-in typeform
+cases including numeric and Grade 1 modes and the Standing Alone rule. 
+It adds a capitals passage indicator that applies to any sequences that don't
+contain small letters, not just sequences with capital letters as does its
+capitals word indicator.
+It provides not one but four built-in typeform
 indicators plus three additional typeform indicators that transcribers can use for other
 typeforms. 
