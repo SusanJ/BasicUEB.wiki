@@ -36,13 +36,16 @@ a lexer to do is what I described earlier, the
 lexer grammar 
 would only need these two lines:
 
-```AND: 'and';
- LETTER: [a-z];```
+```
+      AND    : 'and';
+      LETTER : [a-z];
+```
 
-[At this point braille transcribers might be thinking  it's not always correct to use a contraction.  It  used to be frowned on to use the
+[At this point braille transcribers might be thinking  it's not always correct to use a contraction
+which is true.  It  used to be frowned on to use the
 contraction for "and" in "Vandyke" although per Rulebook Sec. 10.3.1, it
 is permitted in UEB. Later I'll explain how the use of ANTLR 4 aids in dealing
-with such issues.]
+with exceptions and other difficult issues.]
 
 The second step in parsing is carried out by a second app known
 as a parser. Parsers take the output of lexers as input for grammatical analysis. ANTLR 4 creates parsers using the same method as it does for lexers. The ANTLR 4 user writes a specification known as a parser grammar and ANTLR 4 automatically
