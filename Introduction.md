@@ -1,12 +1,14 @@
 Welcome to the BasicUEB wiki! These posts are intended for persons with some
 familiarity with English contracted literary braille. 
 
-One goal of the BasicUEB project is to develop software for automatically translating entire 
+One goal of the BasicUEB project is to develop highly accurate software for automatically translating complete 
 non-technical print documents to
-UEB contracted literary braille.  The project does not address real-time translation such as that 
-supported by screenreaders and braille displays.
+UEB contracted literary braille.  Note that the underlying technolgy
+utilized in  this project is not appropriate for real-time translation 
+(of streaming input) such as that 
+provided by screenreaders and braille displays.
 
-A second goal is to learn  whether the approach of *parsing a print document* as the first step 
+A second goal is to learn  whether the apparently new approach of *parsing a print document* as the first step 
 in its translation  to braille is useful.  So far I've found it very effective.  In the past 
 I'd previously developed translators from print to EBAE using a variant of the 
 well-known translation table (see [article](http://www.dotlessbraille.org/brlalgs.htm))
