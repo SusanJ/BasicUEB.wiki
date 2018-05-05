@@ -6,7 +6,7 @@ non-technical print documents to
 UEB contracted literary braille.  The project does not address real-time translation such as that 
 supported by screenreaders and braille displays.
 
-A second goal is to learn  whether the approach of parsing a print document as the first step 
+A second goal is to learn  whether the approach of *parsing a print document* as the first step 
 in its translation  to braille is useful.  So far I've found it very effective.  In the past 
 I'd previously developed translators from print to EBAE using a variant of the 
 well-known translation table (see [article](http://www.dotlessbraille.org/brlalgs.htm))
@@ -35,3 +35,5 @@ capitals word indicator.
 It provides not one but four built-in sets of typeform
 indicators plus three additional sets that transcribers can use for their choices of
 of other typeforms. 
+
+Planned upcoming wiki pages will explain what parsing is and how I've been using it.
