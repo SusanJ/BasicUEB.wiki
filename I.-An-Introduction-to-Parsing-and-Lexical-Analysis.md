@@ -24,7 +24,7 @@ print to contracted braille.]
 Before I get to the second step, "grammatical analysis," I want to first explain more
 about how to create a lexer app.  There are a number of software tools that
 create lexers but the one I'm using is  [ANTLR 4](http://www.antlr.org) which has some nice
-advantages I'll describe later.  In order to create the desired lexer
+advantages I'll describe later wiki pages.  In order to create the desired lexer
 the 
 ANTLR 4 user writes a specification for the lexer known as a lexer grammar
 and the 
@@ -36,5 +36,15 @@ a lexer to do is what I described earlier, the
 lexer grammar 
 would only need these two lines:
 
-`AND: 'and';
- LETTER: '[a-z]';`
+`AND: 'and';`
+ `LETTER: '[a-z]';`
+
+[At this point braille transcribers might be thinking  it's not always correct to use a contraction.  It  used to be frowned on to use the
+contraction for "and" in "Vandyke" although per Rulebook Sec. 10.3.1, it
+is permitted in UEB. Later I'll explain how the use of ANTLR 4 aids in dealing
+with such issues.]
+
+The second step in parsing is carried out by a second app known
+as a parser. Parsers take the output of lexers as input for grammatical analysis. ANTLR 4 creates parsers using the same method as it does for lexers. The ANTLR 4 user writes a specification known as a parser grammar and ANTLR 4 automatically
+generates the corresponding parser. An upcoming wiki page in this series
+will provide more information about the use and purpose of parsers.
