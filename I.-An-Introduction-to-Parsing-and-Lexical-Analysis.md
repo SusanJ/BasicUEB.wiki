@@ -8,10 +8,10 @@ I've been using parsing to aid in automating the accurate translation of print
 documents to UEB.
 
 The first step in parsing is *lexical analysis* which means that
-a software application known as a lexer breaks up (tokenizes) the input into pieces, known
+a software application known as a lexer breaks up (tokenizes) input test into pieces, known
 as tokens, according
-to a particular specification.  Imagine a very simple specification for
-text that instructs a lexer to treat the sequence "and" as a single
+to a particular specification.  Imagine a very simple specification 
+t that instructs a lexer to treat the sequence "and" as a single
 token and to otherwise treat individual letters as single tokens. The
 lexer output for the input word "dandy" would thus be the three tokens "d", "and", and "y." This tokenization is conveniently illustrated as "d(and)y"
  using a format common ino older braille manuals.
@@ -19,7 +19,7 @@ lexer output for the input word "dandy" would thus be the three tokens "d", "and
 [Of course, if all someone wanted to do is to find
  the occurrences of the sequence "and" in an electronic document, they could do it with
 the "find " feature of a word processor or text editor.
-Unfortunately, manual use such fearues isn't adequate for translating
+Unfortunately, manual use such features isn't adequate for translating
 print to contracted braille.]
 
 Before I get to the second and third steps of parsing, I want to first explain 
@@ -29,7 +29,7 @@ advantages I'll describe in later wiki pages.  In order to create the desired le
 the 
 ANTLR 4 user writes a specification for the lexer known as a lexer grammar,
 supplies the grammar as input to 
-the 
+an 
 ANTLR 4 app, and the app
 automatically generates the lexer corresponding to the input grammar.
  If,
@@ -43,12 +43,12 @@ would only need these two lines:
       LETTER : [a-z];
 ```
 
-[At this point braille transcribers might be wondering about the exceptions to the braille rules.
+[At this point braille transcribers might be worrying about automating
+exceptions to the braille rules.
 For example, it  used to be frowned on to use the
 contraction for "and" in "Vandyke" and "bandog" although per Rulebook Sec. 10.3.1, the former
-is permitted in UEB; I don't know about the latter. 
-Later I'll explain how the use of ANTLR 4 actually simplifies dealing
-with exceptions and other difficult issues.]
+is permitted in UEB; I don't know about the latter. how  the use of ANTLR 4 cany simplify dealing
+with exceptions and other difficult braille translation issues.]
 
 The second step in parsing is carried out by a second piece of software known
 as a parser. Parsers use the output of lexers as input for grammatical analysis. ANTLR 4 creates parsers using the same approach it uses  for creating lexers. The ANTLR 4 user writes a specification known as a parser grammar,
