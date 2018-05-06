@@ -3,15 +3,15 @@ computer programs that are written in programming languages that
 humans understand 
 are automatically converted to the machine code that computers understand.  Providing a technical introduction to this huge
 and important subject is way beyond the scope of this wiki. However,
-while I've discovered that utilizing the modern ANTLR 4 parser generator has
+while I've discovered that utilizing the modern **ANTLR 4 parser generator** has
 greatly simplified my own development of braille software, I am not aware of
 any other braille software projects that utilize parsing technology.
 My aim here is thus to provide a  few simple braille-related examples to introduce
 this subject to others interested in braille software. Also, even persons with some
-familiarity parsing technology may not be aware of the new support
-ANTLR 4 provides for annotating a parse tree which, as will be explained in
-later pages, is a truly wonderful way to translate the output of a parser
-into a some other representation.
+familiarity with parsing technology may not be aware of the new support
+ANTLR 4 provides for **annotating a parse tree** which, as will be explained in
+later pages, is a truly wonderful way to translate print to braille and
+braille to print.
 
 
 The first step in parsing is *lexical analysis* which means that
