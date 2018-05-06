@@ -3,9 +3,12 @@ computer programs that are written in programming languages that
 humans understand 
 are automatically converted to the machine code that computers understand.  Providing a technical introduction to this huge
 and important subject is way beyond the scope of this wiki. However,
-by giving a few braille-based examples I hope to make it clear how
-I've been using parsing to aid in automating the accurate translation of print 
-documents to UEB.
+while I've discovered that utilizing the modern ANTLR 4 parser generator has
+greatly simplified my own development of braille software, I am not aware of
+any other braille software projects that utilize parsing technology.
+My aim here is thus to provide a  few simple braille-related examples to introduce
+this subject to others interested in braille software.
+
 
 The first step in parsing is *lexical analysis* which means that
 a software application known as a lexer breaks up (tokenizes) input text into pieces, known
