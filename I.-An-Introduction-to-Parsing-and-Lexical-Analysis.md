@@ -11,7 +11,7 @@ The first step in parsing is *lexical analysis* which means that
 a software application known as a lexer breaks up (tokenizes) input test into pieces, known
 as tokens, according
 to a particular specification.  Imagine a very simple specification 
-t that instructs a lexer to treat the sequence "and" as a single
+that instructs a lexer to treat the sequence "and" as a single
 token and to otherwise treat individual letters as single tokens. The
 lexer output for the input word "dandy" would thus be the three tokens "d", "and", and "y." This tokenization is conveniently illustrated as "d(and)y"
  using a format common ino older braille manuals.
@@ -47,11 +47,14 @@ would only need these two lines:
 exceptions to the braille rules.
 For example, it  used to be frowned on to use the
 contraction for "and" in "Vandyke" and "bandog" although per Rulebook Sec. 10.3.1, the former
-is permitted in UEB; I don't know about the latter. how  the use of ANTLR 4 cany simplify dealing
+is permitted in UEB; I don't know about the latter. Hopefully, once I get to the third
+step, it will become clear how  the use of ANTLR 4's tree-walker support can simplify dealing
 with exceptions and other difficult braille translation issues.]
 
 The second step in parsing is carried out by a second piece of software known
-as a parser. Parsers use the output of lexers as input for grammatical analysis. ANTLR 4 creates parsers using the same approach it uses  for creating lexers. The ANTLR 4 user writes a specification known as a parser grammar,
-provides it as input to ANTLR 4, and ANTLR automatically
+as a parser. Parsers use the output of lexers as input for grammatical analysis which is output as
+a parse tree. ANTLR 4 creates parsers 
+using the same approach it uses  for creating lexers. The ANTLR 4 user writes a specification known as a parser grammar,
+provides it as input to an ANTLR app, and the app automatically
 generates the corresponding parser. An upcoming wiki page in this series
 will provide more information about the use and purpose of parsers.
